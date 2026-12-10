@@ -12,7 +12,7 @@
 .top_and_bottom_background {
     background-color: #e4e1ae;
     text-align: right;
-    padding: 15px;
+    padding: 20px;
 }
 
 .titles {
@@ -70,6 +70,7 @@ table {
     text-align: center;
     margin: 15px;
     border-collapse: collapse;
+    justify-self: center;
 }
 
 th, td{
@@ -78,7 +79,7 @@ th, td{
     text-align: left;
 }
 
-p, label, legend, tr, td {
+label, legend, tr, td {
     font-family: "League Spartan", sans-serif;
     font-weight: 400;
     font-style: normal;
@@ -87,7 +88,14 @@ p, label, legend, tr, td {
     font-size: 17px;
 }
 
-
+p{
+    font-family: "League Spartan", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+    padding: 20px;
+    font-size: 17px;
+}
 
 .logo {
     width: 40px;
@@ -106,6 +114,7 @@ p, label, legend, tr, td {
     font-weight: 400;
     font-style: normal;
     color: black;
+
 }
 
 a {
@@ -119,6 +128,7 @@ a {
 
 .main_background {
     background-color: #304C71;
+    padding: 30px; 
 }
 
 input:user-invalid {
