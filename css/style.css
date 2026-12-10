@@ -56,6 +56,16 @@ button {
     font-size: 17px;
 }
 
+form{
+    text-align: center;
+    padding: 30px;
+}
+
+textarea {
+    padding: 5px;
+    width: 50%;
+}
+
 table {
     text-align: center;
     margin: 15px;
@@ -100,9 +110,11 @@ p, label, legend, tr, td {
 
 a {
     font-family: "Bree Serif", serif;
-    font-weight: 400;
+    font-weight: 500;
+    font-size: 20px;
     font-style: normal;
     color: black;
+    padding: 3px;
 }
 
 .main_background {
